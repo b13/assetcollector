@@ -23,9 +23,9 @@ class AssetCollectorTest extends FunctionalTestCase
     public function buildXmlTagBuildsXmlTagForExistingFile(): void
     {
         $assetCollector = new AssetCollector();
-        $assetCollector->addXmlFile('EXT:assetcollector/Resources/Public/Icons/Extension.svg');
+        $assetCollector->addXmlFile('EXT:assetcollector/Tests/Functional/Fixtures/Icons/TestIcon.svg');
         $content = $assetCollector->buildInlineXmlTag();
-        self::assertStringContainsString('<rect id="BG-Color" width="64" height="64" rx="4" ry="4" style="fill:#ba9af6"></rect>', $content);
+        self::assertStringContainsString('<rect id="test-icon-rect" width="64" height="64" fill="#ba9af6"></rect>', $content);
     }
 
     #[Test]
