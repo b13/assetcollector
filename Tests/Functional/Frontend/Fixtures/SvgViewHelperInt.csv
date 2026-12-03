@@ -8,5 +8,5 @@ page.10 = COA_INT
 page.10.10 = FLUIDTEMPLATE
 page.10.10.templateRootPaths.10 = EXT:assetcollector/Tests/Functional/Frontend/Fixtures/Templates
 page.10.10.templateName = SvgViewHelper.html
-plugin.tx_assetcollector.icons.download = EXT:assetcollector/Resources/Public/Icons/Extension.svg
+plugin.tx_assetcollector.icons.download = EXT:assetcollector/Tests/Functional/Fixtures/Icons/TestIcon.svg
 "

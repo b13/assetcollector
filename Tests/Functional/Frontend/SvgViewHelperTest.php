@@ -25,12 +25,12 @@ class SvgViewHelperTest extends FunctionalTestCase
     {
         $this->importCSVDataSet(__DIR__ . '/Fixtures/SvgViewHelper.csv');
         $response = $this->executeFrontendSubRequest(new InternalRequest('http://localhost/'));
-        $expected = '<svg><use xlink:href="#icon-Extension"></use></svg>';
+        $expected = '<svg><use xlink:href="#icon-TestIcon"></use></svg>';
         $body = (string)$response->getBody();
         self::assertStringContainsString($expected, $body);
         $expected = '<svg class="tx_assetcollector"';
         self::assertStringContainsString($expected, $body);
-        $expected = '<rect id="BG-Color" width="64" height="64" rx="4" ry="4" style="fill:#ba9af6"></rect>';
+        $expected = '<rect id="test-icon-rect" width="64" height="64" fill="#ba9af6"></rect>';
         self::assertStringContainsString($expected, $body);
     }
 
@@ -39,12 +39,12 @@ class SvgViewHelperTest extends FunctionalTestCase
     {
         $this->importCSVDataSet(__DIR__ . '/Fixtures/SvgViewHelperWithNoBodyTag.csv');
         $response = $this->executeFrontendSubRequest(new InternalRequest('http://localhost/'));
-        $expected = '<svg><use xlink:href="#icon-Extension"></use></svg>';
+        $expected = '<svg><use xlink:href="#icon-TestIcon"></use></svg>';
         $body = (string)$response->getBody();
         self::assertStringContainsString($expected, $body);
         $expected = '<svg class="tx_assetcollector"';
         self::assertStringContainsString($expected, $body);
-        $expected = '<rect id="BG-Color" width="64" height="64" rx="4" ry="4" style="fill:#ba9af6"></rect>';
+        $expected = '<rect id="test-icon-rect" width="64" height="64" fill="#ba9af6"></rect>';
         self::assertStringContainsString($expected, $body);
     }
 }
