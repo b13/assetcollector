@@ -2,6 +2,12 @@
 	"name": "b13/assetcollector",
 	"type": "typo3-cms-extension",
 	"description": "Asset collector - Add CSS and SVG files and strings as inline style tag/inline svg to the html code.",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=assetcollector",
+	"support": {
+		"docs": "https://b13.com/typo3-extensions/asset-collector?utm_source=packagist&utm_medium=referral&utm_campaign=assetcollector",
+		"source": "https://github.com/b13/assetcollector",
+		"issues": "https://github.com/b13/assetcollector/issues"
+	},
 	"license": "GPL-2.0-or-later",
 	"authors": [
 		{
